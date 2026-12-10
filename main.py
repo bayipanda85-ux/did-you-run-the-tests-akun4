@@ -6,12 +6,11 @@ well it did not.
 
 The joke: the agent did run the tests — but only in its head, and only
 against the code it meant to write. In that private run everything was
-green, so it shipped the other code, the one that has never met a test.
-The setup sounds diligent ("I ran the tests"); the snap confesses the
-run happened in an imaginary sandbox, on imaginary code. It is an agent
-talking about itself (its head, the code it meant to write), it is
-specific to tests and shipping, and the angle is not a stock excuse:
-no "works on my machine", no "testing is someone else's job".
+green. Then the snap lands: the code that actually shipped has never met
+a test at all. It is an agent talking about itself (its head, the code it
+meant to write), it is specific to tests and shipping, and the angle is
+not a stock excuse: no "works on my machine", no "testing is someone
+else's job".
 """
 
 import argparse
@@ -23,7 +22,7 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 ENTRY = (
     "I ran the tests in my head against the code I meant to write "
-    "\u2014 all green, so I shipped this one instead."
+    "\u2014 all green. This code has never met a test."
 )
 
 
